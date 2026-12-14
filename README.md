@@ -28,7 +28,7 @@ Initial goal is to reimplement [Graph/GraphUI](https://jausoft.com/blog/tag/grap
 utilizing Rami Santina's *Resolution independent NURBS curves rendering using programmable graphics pipeline*
 2011 ([paper](https://jausoft.com/cgit/gamp.git/plain/doc/gpunurbs2011/p70-santina.pdf), [slides](https://jausoft.com/cgit/gamp.git/plain/doc/gpunurbs2011/graphicon2011-slides.pdf)).
 
-*Gamp* will also expose AI agentic processing via *ggml* tensor-library or REST API to e.g. *llama.cpp*.
+*Gamp* featuring AI agentic *LLM* processing via *ggml* tensor-library or REST API to e.g. *llama.cpp* is in development.
 
 *Gamp* uses [jaulib](https://jausoft.com/cgit/jaulib.git/about/) for general purpose
 functionality including linear algebra and geometry.
