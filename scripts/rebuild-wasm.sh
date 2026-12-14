@@ -9,6 +9,8 @@ bname=`basename $0 .sh`
 logfile=$rootdir/$bname-wasm.log
 rm -f $logfile
 
+killall mini_httpd
+
 CPU_COUNT=`getconf _NPROCESSORS_ONLN`
 
 # run 'dpkg-reconfigure locales' enable 'en_US.UTF-8'
@@ -28,7 +30,7 @@ buildit() {
     if [ -x /usr/bin/time ] ; then
         time_cmd="time"
         echo "time command available: ${time_cmd}"
-    else 
+    else
         time_cmd=""
         echo "time command not available"
     fi

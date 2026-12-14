@@ -1,4 +1,4 @@
-# Gamp: Graphics, Audio, Multimedia and Processing Framework
+# Gamp: Graphics, Audio, Multimedia and AI-Processing Framework
 
 [Original document location](https://jausoft.com/cgit/gamp.git/about/).
 
@@ -16,7 +16,7 @@ the same way as [JogAmp](https://jogamp.org/), but natively plus using [WebAssem
 This project's canonical repositories is hosted on [Gothel Software](https://jausoft.com/cgit/gamp.git/).
 
 ## Goals
-*Gamp* addresses hardware accelerated graphics, audio, multimedia and processing.
+*Gamp* addresses hardware accelerated graphics, audio, multimedia and AI-processing.
 It is implemented in C++, supports WebAssembly and perhaps interfacing w/ other languages/systems.
 
 *Gamp* replicates [JogAmp](https://jogamp.org/)'s experience natively via C++ in a condensed form,
@@ -27,6 +27,8 @@ Ironically this will bring back *runs everywhere* including *the web*.
 Initial goal is to reimplement [Graph/GraphUI](https://jausoft.com/blog/tag/graph_type_rendering/)
 utilizing Rami Santina's *Resolution independent NURBS curves rendering using programmable graphics pipeline*
 2011 ([paper](https://jausoft.com/cgit/gamp.git/plain/doc/gpunurbs2011/p70-santina.pdf), [slides](https://jausoft.com/cgit/gamp.git/plain/doc/gpunurbs2011/graphicon2011-slides.pdf)).
+
+*Gamp* will also expose AI agentic processing via *ggml* tensor-library or REST API to e.g. *llama.cpp*.
 
 *Gamp* uses [jaulib](https://jausoft.com/cgit/jaulib.git/about/) for general purpose
 functionality including linear algebra and geometry.
