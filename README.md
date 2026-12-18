@@ -30,8 +30,10 @@ utilizing Rami Santina's *Resolution independent NURBS curves rendering using pr
 
 *Gamp* featuring AI agentic *LLM* processing via *ggml* tensor-library or REST API to e.g. *llama.cpp* is in development.
 
-*Gamp* uses [jaulib](https://jausoft.com/cgit/jaulib.git/about/) for general purpose
+*Gamp* uses
+- [jaulib](https://jausoft.com/cgit/jaulib.git/about/) for general purpose
 functionality including linear algebra and geometry.
+- [Typecast2](https://jausoft.com/cgit/typecast2.git/about/) for OpenType font support.
 
 ### Coverage
 #### Video Clips
@@ -143,6 +145,7 @@ with [topics](https://jausoft.com/projects/gamp/build/documentation/cpp/html/top
   - libunwind8 >= 1.2.1
   - libcurl4 >= 7.74 (tested, lower may work)
 - [jaulib](https://jausoft.com/cgit/jaulib.git/about/) *submodule*
+- [Typecast2](https://jausoft.com/cgit/typecast2.git/about/) *submodule*
 - [SDL2 library](https://www.libsdl.org/) is supported
 - [emscripten](https://emscripten.org/) for [WebAssembly](https://webassembly.org/) (*optional*)
 

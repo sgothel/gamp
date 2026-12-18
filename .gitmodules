@@ -4,3 +4,6 @@
 [submodule "ports/glutess2"]
 	path = ports/glutess2
 	url = ../glutess2
+[submodule "typecast2"]
+	path = typecast2
+	url = ../typecast2
