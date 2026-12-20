@@ -1,5 +1,6 @@
 set (gamp_LIB_INCLUDE_DIRS
   ${PROJECT_SOURCE_DIR}/jaulib/include
+  ${PROJECT_SOURCE_DIR}/typecast2/include
   ${PROJECT_SOURCE_DIR}/include
   ${CMAKE_CURRENT_BINARY_DIR}/../ports/glutess2/include
 )
@@ -11,15 +12,29 @@ include_directories(
 )
 
 set (gamp_COMMON_LIB_SRCS
-  ${PROJECT_SOURCE_DIR}/jaulib/src/basic_types.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/base_codec.cpp
+  ${PROJECT_SOURCE_DIR}/jaulib/src/basic_types.cpp
+  ${PROJECT_SOURCE_DIR}/jaulib/src/byte_stream.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/cpuid.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/debug.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/environment.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/file_util.cpp
+  ${PROJECT_SOURCE_DIR}/jaulib/src/io_util.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/string_cfmt.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/os_support.cpp
+  ${PROJECT_SOURCE_DIR}/jaulib/src/utf_common.cpp
+  ${PROJECT_SOURCE_DIR}/jaulib/src/utf_utf8_dfa_decode.cpp
   ${PROJECT_SOURCE_DIR}/jaulib/src/unix/user_info.cpp
+
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/cff/charstring.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/cff/stdstrings.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/cff/t2interpreter.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/ot/table/cff.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/ot/table/cmap.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/ot/table/glyf.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/ot/table/glyfcompdesc.cpp
+  ${PROJECT_SOURCE_DIR}/typecast2/src/typecast2/ot/table/post.cpp
+
   ${PROJECT_SOURCE_DIR}/src/gamp.cpp
   ${PROJECT_SOURCE_DIR}/src/gamp_av_base.cpp
   ${PROJECT_SOURCE_DIR}/src/gamp_graph.cpp

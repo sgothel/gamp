@@ -1,5 +1,6 @@
 include_directories(
   ${PROJECT_SOURCE_DIR}/jaulib/include
+  ${PROJECT_SOURCE_DIR}/typecast2/include
   ${PROJECT_SOURCE_DIR}/include
   ${CMAKE_CURRENT_BINARY_DIR}/../ports/glutess2/include
 )

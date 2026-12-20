@@ -17,6 +17,7 @@
 #include <jau/enum_util.hpp>
 #include <jau/math/geom/geom3f.hpp>
 #include <jau/math/geom/plane/affine_transform.hpp>
+#include <jau/math/geom/concepts.hpp>
 #include <jau/math/vec3f.hpp>
 
 #include <gamp/graph/Graph.hpp>
@@ -222,6 +223,7 @@ namespace gamp::graph {
         }
 
       public:
+        /// Returns the bounding box of this OutlineShape
         const AABBox3f& bounds() const noexcept {
             if ( is_set(m_dirtyBits, DirtyBits::bounds) ) {
                 validateBoundingBox();
@@ -771,6 +773,7 @@ namespace gamp::graph {
          */
         const VertexList& getVertices();
 
+        /// Returns a brief string representation of this OutlineShape
         std::string toString() const noexcept {
             std::string r("OutlineShape[");
             r.append("dirty ").append(to_string(m_dirtyBits))
@@ -784,6 +787,8 @@ namespace gamp::graph {
 
     };
 
+    /// Ensure OutlineShape fulfills the OutlinesReadOnlyConcept requirement
+    static_assert( jau::math::geom::OutlinesReadOnlyConcept<OutlineShape> );
 
     /**@}*/
 
